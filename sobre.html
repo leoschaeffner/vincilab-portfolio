@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>VinciLab · Como funciona</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--green:#006B5E;--green-l:#00A88F;--yellow:#FFD100;--bg:#f4f6f8;--card:#fff;--text:#111827;--muted:#5b6472;--border:#e5e7eb;--radius:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1316;--card:#171c20;--text:#e8ecef;--muted:#9aa4ad;--border:#2a3238}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans','Segoe UI',sans-serif;line-height:1.6}
+a{color:var(--green-l)}
+.topo{background:var(--green);color:#fff;padding:56px 16px 64px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.marca{font-weight:800;font-size:15px;letter-spacing:1px;opacity:.85}
+h1{font-size:clamp(28px,4.5vw,44px);line-height:1.15;margin:10px 0 14px;font-weight:800;max-width:760px}
+.lead{font-size:17px;max-width:720px;opacity:.92;margin:0}
+.aviso{display:inline-block;margin-top:22px;background:var(--yellow);color:#1a1d23;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px}
+.botoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:700;font-size:14px;text-decoration:none;background:#fff;color:var(--green)}
+.btn.sec{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+section{padding:44px 0 8px}
+h2{font-size:24px;margin:0 0 6px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 22px;max-width:760px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card a.ir{display:inline-block;margin-top:10px;font-weight:700;font-size:13px;text-decoration:none}
+.fluxo{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;counter-reset:passo}
+.passo{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;position:relative}
+.passo::before{counter-increment:passo;content:counter(passo);position:absolute;top:14px;right:16px;font-weight:800;color:var(--green-l);font-size:20px}
+.passo h3{margin:0 0 4px;font-size:15px;padding-right:22px}
+.passo p{margin:0;font-size:13px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+.tbl{overflow-x:auto}
+ul.lista{margin:0;padding-left:20px;color:var(--muted);font-size:14px}
+ul.lista li{margin:4px 0}
+ul.lista b{color:var(--text)}
+footer{padding:40px 0 60px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <div class="marca">VINCILAB</div>
+  <h1>Gestão de práticas laboratoriais em um só lugar</h1>
+  <p class="lead">Painel que junta planilhas de várias áreas (tutoria, agendamentos, portfólios, laboratórios, RH e insumos) e mostra, para cada perfil de usuário, só o que ele precisa acompanhar.</p>
+  <div class="aviso">Versão de portfólio · todos os nomes, polos e números são fictícios</div>
+  <div class="botoes">
+    <a class="btn" href="index.html">Abrir o Dashboard</a>
+    <a class="btn sec" href="#portais">Ver os 4 portais</a>
+    <a class="btn sec" href="#personalizacoes">Personalizações</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section>
+  <h2>O problema que ele resolve</h2>
+  <p class="sub">Em uma rede com centenas de polos, as práticas de laboratório dependem de muita coisa ao mesmo tempo: ter tutor contratado, o laboratório estar pronto, a prática ser agendada no período certo, os alunos comparecerem, o tutor enviar o portfólio e os insumos chegarem. Cada informação vivia numa planilha diferente, de um time diferente.</p>
+  <div class="grade">
+    <div class="card"><h3>Antes</h3><p>Planilhas soltas, conferência manual e análises que levavam dias e já nasciam desatualizadas.</p></div>
+    <div class="card"><h3>Depois</h3><p>Um painel que se atualiza sozinho, com indicadores por estado, polo, curso, laboratório e disciplina, e listas prontas para agir.</p></div>
+    <div class="card"><h3>Para quem</h3><p>Gestão, coordenadores de curso, multiplicadores de campo e equipe de laboratórios, cada um com a sua visão.</p></div>
+  </div>
+</section>
+
+<section id="portais">
+  <h2>Os 4 portais</h2>
+  <p class="sub">Mesmo login, mesma base de dados, telas diferentes para cada público.</p>
+  <div class="grade">
+    <div class="card"><h3>Dashboard</h3><p>Visão completa: portfólios enviados, gerenciamento das ofertas, agendas e horários, ficha dos tutores, vagas de RH, conformidade das práticas, previsão de insumos e check-in dos tutores.</p><a class="ir" href="index.html">Abrir →</a></div>
+    <div class="card"><h3>Portal Coordenadores</h3><p>Visão simplificada e travada por curso: "esse polo teve oferta dessa prática?", com a lista de pendências por polo.</p><a class="ir" href="coordenadores.html">Abrir →</a></div>
+    <div class="card"><h3>Painel do Gestor</h3><p>Resumo executivo em uma tela: engajamento dos alunos, gerenciamento por tutor, turnover, ocorrências de campo e laboratórios com pendência.</p><a class="ir" href="gestor.html">Abrir →</a></div>
+    <div class="card"><h3>Laboratórios</h3><p>Pendências de implantação, vistorias, remessas de insumos com rastreio e o vínculo de polos sem laboratório ao laboratório mais próximo.</p><a class="ir" href="laboratorios.html">Abrir →</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>Como funciona por dentro</h2>
+  <p class="sub">Arquitetura enxuta, sem servidor próprio: tudo roda em serviços gerenciados.</p>
+  <div class="fluxo">
+    <div class="passo"><h3>Planilhas na nuvem</h3><p>Cada área continua trabalhando na sua planilha (OneDrive/SharePoint). Nada muda na rotina delas.</p></div>
+    <div class="passo"><h3>Atualização automática</h3><p>A cada 2 horas, um robô (GitHub Actions) baixa as planilhas e roda o processamento em Python.</p></div>
+    <div class="passo"><h3>Regras e cruzamentos</h3><p>O script limpa, cruza as fontes (tutor × polo × prática × agenda × portfólio) e calcula os indicadores.</p></div>
+    <div class="passo"><h3>Dados protegidos</h3><p>O resultado vai para um armazenamento privado (Supabase), separado por perfil. A página publicada não carrega nenhum dado.</p></div>
+    <div class="passo"><h3>Login por perfil</h3><p>Cada usuário entra com e-mail e senha e só consegue baixar os dados liberados para o perfil dele.</p></div>
+  </div>
+  <div class="tbl" style="margin-top:18px"><table>
+    <thead><tr><th>Camada</th><th>Tecnologia</th><th>Papel</th></tr></thead>
+    <tbody>
+      <tr><td>Processamento</td><td>Python (pandas)</td><td>Leitura das planilhas, regras de negócio e cálculo dos indicadores</td></tr>
+      <tr><td>Agendamento</td><td>GitHub Actions</td><td>Rodar a atualização a cada 2h e publicar</td></tr>
+      <tr><td>Login e dados</td><td>Supabase (Auth + Storage + regras de acesso)</td><td>Quem pode ver o quê, arquivo por arquivo</td></tr>
+      <tr><td>Interface</td><td>HTML, CSS e JavaScript puro, D3 para o mapa</td><td>Telas, filtros, gráficos e exportações</td></tr>
+      <tr><td>Publicação</td><td>GitHub Pages</td><td>Hospedagem das páginas (sem dados)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="personalizacoes">
+  <h2>Personalizações disponíveis</h2>
+  <p class="sub">O que pode ser ajustado sem reescrever o projeto.</p>
+  <div class="grade">
+    <div class="card"><h3>Perfis e acesso</h3><ul class="lista">
+      <li><b>Administrador e geral:</b> veem tudo.</li>
+      <li><b>Coordenador e multiplicador:</b> só os cursos liberados para eles.</li>
+      <li><b>Login compartilhado</b> para um grupo, quando faz sentido.</li>
+      <li><b>Abas restritas por pessoa</b> (ex.: Conformidade e Check-in só para a gestão).</li>
+    </ul></div>
+    <div class="card"><h3>Usuários pela planilha</h3><ul class="lista">
+      <li>Cadastro, troca de perfil e desligamento editando uma planilha.</li>
+      <li>Um script aplica tudo e desativa quem saiu.</li>
+      <li>Reativar alguém é só voltar a linha.</li>
+    </ul></div>
+    <div class="card"><h3>Fontes de dados</h3><ul class="lista">
+      <li>Fontes obrigatórias e <b>opcionais</b>: sem a planilha, a aba some e o resto funciona.</li>
+      <li>Nova fonte = um link e um leitor no processamento.</li>
+      <li>Tolerante a mudanças de cabeçalho e de formato de data.</li>
+    </ul></div>
+    <div class="card"><h3>Atualização</h3><ul class="lista">
+      <li>Frequência configurável (hoje a cada 2h).</li>
+      <li>Atualização manual sob demanda.</li>
+      <li>Vários semestres lado a lado, com seletor.</li>
+    </ul></div>
+    <div class="card"><h3>Indicadores e regras</h3><ul class="lista">
+      <li>Critérios ajustáveis: raio do check-in, tolerância de horário, turma de 20 alunos, ordens consideradas.</li>
+      <li>Agrupamentos por estado, polo, laboratório, curso, ordem e disciplina.</li>
+      <li>Alertas de desvio (sem tutor, fora do período, laboratório não apto).</li>
+    </ul></div>
+    <div class="card"><h3>Uso no dia a dia</h3><ul class="lista">
+      <li>Exportação em CSV de praticamente toda tabela.</li>
+      <li>Filtros, busca e ordenação por coluna.</li>
+      <li>Modo escuro e layout responsivo.</li>
+      <li>Identidade visual (cores, logo e nomes) trocável.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Nesta demonstração</h2>
+  <div class="card"><ul class="lista">
+    <li><b>Dados 100% fictícios:</b> pessoas, polos, e-mails e telefones foram inventados, e as contagens foram alteradas. Nenhum dado real é exibido.</li>
+    <li><b>Login simulado:</b> a tela de login aparece como no sistema real, mas o botão <b>Entrar</b> abre direto, com perfil de administrador.</li>
+    <li><b>Sem atualização automática:</b> os dados são uma fotografia fixa.</li>
+    <li><b>Funções que dependem do servidor ficam desativadas,</b> como recuperar senha.</li>
+  </ul></div>
+</section>
+</main>
+<footer class="wrap">VinciLab · projeto de portfólio · dados fictícios</footer>
+</body>
+</html>
